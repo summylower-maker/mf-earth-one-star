@@ -7,3 +7,5 @@
 One-line entry for make.fun's [One-Star Reviews of Planet Earth](https://make.fun/bounty/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b) bounty ($2).
 
 The entry line is in `entry.txt`. `main.py` writes it to `/output/entry.txt`.
+
+The line is the entrant's own writing.
